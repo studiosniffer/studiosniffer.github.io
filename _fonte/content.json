@@ -269,14 +269,22 @@
  ],
  "own_links": [
   {
+   "label": "Editora Red Dog Books",
+   "label_en": "Red Dog Books",
+   "url": "https://reddogbooks.art",
+   "url_en": "https://reddogbooks.art"
+  },
+  {
    "label": "Loja Red Dog",
    "label_en": "Red Dog shop",
-   "url": "https://usereddog.com.br"
+   "url": "https://www.usereddog.com.br/",
+   "url_en": "https://www.usereddog.com.br/"
   },
   {
    "label": "Instagram @use.reddog",
    "label_en": "Instagram @use.reddog",
-   "url": "https://instagram.com/use.reddog"
+   "url": "https://instagram.com/use.reddog",
+   "url_en": "https://instagram.com/use.reddog"
   }
  ]
 }

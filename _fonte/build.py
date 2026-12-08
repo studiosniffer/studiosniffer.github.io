@@ -100,7 +100,7 @@ HOME = """{% extends "base" %}{% block main %}
   <p class="kicker">{{ t.own_kicker }}</p>
   <h2>{{ t.own_title }}</h2>
   <p class="lead narrow">{{ t.own_text }}</p>
-  <p class="own-links">{% for l in own_links %}<a href="{{ l.url }}" rel="noopener">{{ l.label if lang=='pt' else l.label_en }} ↗</a>{% endfor %}</p>
+  <p class="own-links">{% for l in own_links %}<a href="{{ l.url if lang=='pt' else l.url_en }}" rel="noopener">{{ l.label if lang=='pt' else l.label_en }} ↗</a>{% endfor %}</p>
   {% set own = films|selectattr('group','equalto','autoral')|list %}
   {% if own %}<ol class="grid">{% for f in own %}
     <li class="card"><a href="{{ r }}{{ film_base }}{{ f.slug }}/{{ ix }}">
