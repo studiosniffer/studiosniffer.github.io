@@ -62,6 +62,8 @@ HOME = """{% extends "base" %}{% block main %}
     <iframe src="https://player.vimeo.com/video/{{ site.reel_vimeo }}?background=1&dnt=1" title="Sniffer Studio · {{ t.reel_label }}" allow="autoplay; fullscreen" loading="eager"></iframe>
     {% elif reel_file %}
     <video src="{{ r }}assets/{{ reel_file }}" autoplay muted loop playsinline></video>
+    {% elif hero_loop %}
+    <video src="{{ r }}assets/films/{{ hero_loop }}" autoplay muted loop playsinline></video>
     {% else %}
     <div class="ph ph-reel"><span>{{ t.reel_pending }}</span></div>
     {% endif %}
@@ -106,7 +108,7 @@ HOME = """{% extends "base" %}{% block main %}
       </div>
       <h3>{{ p.name }}</h3>
       <p class="role">{{ p[lang].role }}</p>
-      <p>{{ p[lang].bio }}</p>
+      {% if p[lang].bio %}<p>{{ p[lang].bio }}</p>{% endif %}
       <a class="mail" href="mailto:{{ p.email }}">{{ p.email }}</a>
     </article>
   {% endfor %}
@@ -172,12 +174,22 @@ def write(path, html):
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
 
+def pronto(txt):
+    return "[" not in (txt or "")
+if not PREVIEW:
+    data["films"] = [f for f in data["films"] if pronto(f["pt"]["title"])]
+    for p in data["people"]:
+        for l in ("pt", "en"):
+            if not pronto(p[l]["role"]): p[l]["role"] = p[l]["role"].split(" · ")[0]
+            if not pronto(p[l]["bio"]): p[l]["bio"] = ""
+hero_loop = "" if reel_file or data["site"]["reel_vimeo"] else (data["films"][0]["loop"] if data["films"] else "")
+
 for lang in ("pt", "en"):
     t = data[lang]
     prefix = "" if lang == "pt" else "en/"
     other_prefix = "en/" if lang == "pt" else ""
     common = dict(t=t, lang=lang, site=data["site"], films=data["films"], people=data["people"],
-                  reel_file=reel_file, logo_file=logo_file, ix=IX, preview=PREVIEW, staging=STAGING, film_base=prefix + "filmes/")
+                  reel_file=reel_file, logo_file=logo_file, hero_loop=hero_loop, ix=IX, preview=PREVIEW, staging=STAGING, film_base=prefix + "filmes/")
     # home: r = caminho relativo até a raiz
     r = "" if lang == "pt" else "../"
     write(prefix + "index.html", env.get_template("home").render(
