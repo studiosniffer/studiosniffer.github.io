@@ -135,6 +135,7 @@ FILM = """{% extends "base" %}{% block main %}
   <p class="tag">{{ f[lang].format }}{% if f.duration %} · {{ f.duration }}{% endif %}</p>
   <div class="player">
     {% if f.vimeo %}<iframe src="https://player.vimeo.com/video/{{ f.vimeo }}?title=0&byline=0&portrait=0&dnt=1" title="{{ f.client }} | {{ f[lang].title }}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    {% elif f.file %}<video src="{{ r }}assets/films/{{ f.file }}" poster="{{ r }}assets/films/{{ f.poster }}" controls playsinline preload="metadata"></video>
     {% else %}<div class="ph"><span>{{ t.pending_video }}</span></div>{% endif %}
   </div>
   <div class="cols">
@@ -166,6 +167,8 @@ for f in data["films"]:
     f["loop"] = media(f"{f['slug']}-loop.mp4")
     f["story"] = media(f"{f['slug']}-story.jpg")
     f["final"] = media(f"{f['slug']}-final.jpg")
+    f["file"] = media(f"{f['slug']}.mp4")
+    f["poster"] = media(f"{f['slug']}-poster.jpg")
 logo_file = next((n for n in ("logo.png",) if (SRC/"assets"/n).exists()), "")
 reel_file = "reel.mp4" if (SRC / "assets" / "reel.mp4").exists() else ""
 

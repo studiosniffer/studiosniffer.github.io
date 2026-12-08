@@ -79,7 +79,7 @@ h3{font:400 26px/1.2 var(--serif);margin:22px 0 4px}
 .back{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
 .back:hover{color:var(--ink)}
 .player{position:relative;aspect-ratio:16/9;background:var(--bg2);margin:28px 0 56px}
-.player iframe{position:absolute;inset:0;height:100%}
+.player iframe,.player video{position:absolute;inset:0;height:100%;width:100%;background:#000}
 .cols{display:grid;grid-template-columns:2fr 1fr;gap:56px;margin-bottom:72px}
 .cols p{color:#cfcac2}
 .behind{border-top:1px solid var(--line);padding-top:56px}
