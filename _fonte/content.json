@@ -1,0 +1,235 @@
+{
+ "site": {
+  "domain": "https://studiosniffer.com",
+  "reel_vimeo": "",
+  "contato": "contato@studiosniffer.com"
+ },
+ "pt": {
+  "lang": "pt-BR",
+  "other": "en",
+  "other_label": "EN",
+  "this_label": "PT",
+  "title": "Sniffer Studio · Cinema de animação para marcas",
+  "description": "Estúdio de cinema de animação para marcas. Manifestos, séries e histórias de legado, com direção de autor e conversa direta com quem decide.",
+  "nav": {
+   "films": "Filmes",
+   "people": "Quem conduz",
+   "contact": "Contato"
+  },
+  "hero_kicker": "Estúdio criativo de arte visual e animação para marcas, entretenimento e cultura",
+  "hero_title": "Narrativas que a marca guarda.",
+  "hero_text": "Manifestos, séries e histórias de legado, com direção de autor do roteiro à última cena e conversa direta com quem decide na marca.",
+  "reel_label": "Reel",
+  "reel_pending": "Reel em finalização",
+  "films_kicker": "Trabalho selecionado",
+  "films_title": "MGB | Série de seis filmes",
+  "films_text": "Um manifesto, uma história de origem e uma série sobre os superpoderes que a natação ensina. Roteiro, direção de arte, personagens e animação feitos no estúdio.",
+  "film_cta": "Ver o filme",
+  "film_back": "Todos os filmes",
+  "film_synopsis": "Sinopse",
+  "film_behind": "Bastidores",
+  "film_story": "Storyboard",
+  "film_final": "Quadro final",
+  "film_credits": "Créditos",
+  "film_next": "Próximo filme",
+  "pending_video": "Filme em publicação",
+  "pending_img": "Imagem a incluir",
+  "people_kicker": "Quem conduz",
+  "people_title": "Poucos projetos por vez, com direção de ponta a ponta.",
+  "contact_kicker": "Contato",
+  "contact_title": "Fale direto com quem dirige.",
+  "contact_text": "Sem formulário: escreva para um de nós.",
+  "contact_general": "Contato geral",
+  "footer": "Sniffer Studio · Curitiba, Brasil",
+  "slogan": "Sempre no rastro de grandes histórias para contar."
+ },
+ "en": {
+  "lang": "en",
+  "other": "pt",
+  "other_label": "PT",
+  "this_label": "EN",
+  "title": "Sniffer Studio · Animated cinema for brands",
+  "description": "An animation studio for brands. Manifestos, series and legacy stories, with authorial direction and a direct line to the people who decide.",
+  "nav": {
+   "films": "Films",
+   "people": "People",
+   "contact": "Contact"
+  },
+  "hero_kicker": "A creative studio for visual art and animation: brands, entertainment, arts & culture",
+  "hero_title": "Stories a brand keeps.",
+  "hero_text": "Manifestos, series and legacy stories, directed from the first draft to the last frame, in direct conversation with the people who decide.",
+  "reel_label": "Reel",
+  "reel_pending": "Reel coming soon",
+  "films_kicker": "Selected work",
+  "films_title": "MGB | A series of six films",
+  "films_text": "A manifesto, an origin story and a series on the superpowers swimming teaches. Script, art direction, characters and animation made in-house.",
+  "film_cta": "Watch the film",
+  "film_back": "All films",
+  "film_synopsis": "Synopsis",
+  "film_behind": "Behind the scenes",
+  "film_story": "Storyboard",
+  "film_final": "Final frame",
+  "film_credits": "Credits",
+  "film_next": "Next film",
+  "pending_video": "Film coming soon",
+  "pending_img": "Image to come",
+  "people_kicker": "People",
+  "people_title": "A few projects at a time, directed end to end.",
+  "contact_kicker": "Contact",
+  "contact_title": "Talk directly to the people who direct.",
+  "contact_text": "No forms: write to one of us.",
+  "contact_general": "General enquiries",
+  "footer": "Sniffer Studio · Curitiba, Brazil",
+  "slogan": "Always on the trail of great stories to tell."
+ },
+ "films": [
+  {
+   "slug": "a-testemunha",
+   "client": "MGB",
+   "vimeo": "",
+   "duration": "2min31s",
+   "pt": {
+    "title": "A Testemunha",
+    "format": "MANIFESTO",
+    "synopsis": "A água conta a própria história: viu a vida nascer, os gigantes caírem e a humanidade surgir. No fim, revela que tudo o que testemunhou também vive em quem nada.",
+    "behind": "A narradora é a própria água, e ela nunca aparece como piscina até o último minuto: o filme inteiro é feito de gotas e partículas em preto e branco, e só no fecho o nadador real entra em cena. Um manifesto de marca construído como cinema, não como peça de campanha.",
+    "credits": "Roteiro e direção: Fabio Miraglia · Produção: Sniffer Studio"
+   },
+   "en": {
+    "title": "The Witness",
+    "format": "MANIFESTO",
+    "synopsis": "Water tells its own story: it saw life begin, giants fall and humankind arrive. In the end, it reveals that everything it witnessed also lives in every swimmer.",
+    "behind": "The narrator is water itself, and it never appears as a pool until the last minute: the whole film is built from drops and particles in black and white, and only at the close does a real swimmer enter the frame. A brand manifesto made as cinema, not as a campaign piece.",
+    "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
+   }
+  },
+  {
+   "slug": "herois-aquaticos",
+   "client": "MGB",
+   "vimeo": "",
+   "duration": "1min28s",
+   "pt": {
+    "title": "Heróis Aquáticos",
+    "format": "LEGADO",
+    "synopsis": "De Ituverava para o mundo, um nadador atravessa oceanos e encontra a tripulação dos Heróis Aquáticos. Juntos, partem para provar que o extraordinário está em cada um de nós.",
+    "behind": "O filme apresenta, um a um, os oito mascotes da metodologia, cada um com um valor próprio: afeição, curiosidade, gentileza, coragem, criatividade, respeito, liderança e perseverança. A trajetória do fundador vira o mito de origem do universo de personagens.",
+    "credits": "Roteiro e direção: Fabio Miraglia · Produção: Sniffer Studio"
+   },
+   "en": {
+    "title": "Aquatic Heroes",
+    "format": "LEGACY",
+    "synopsis": "From a small town in Brazil to the world, a swimmer crosses oceans and meets the crew of the Aquatic Heroes. Together they set out to prove that the extraordinary lives in each of us.",
+    "behind": "The film introduces the method's eight mascots one by one, each carrying its own value: affection, curiosity, kindness, courage, creativity, respect, leadership and perseverance. The founder's journey becomes the origin myth of the whole character universe.",
+    "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
+   }
+  },
+  {
+   "slug": "conquistas",
+   "client": "MGB",
+   "vimeo": "",
+   "duration": "1min28s",
+   "pt": {
+    "title": "Conquistas",
+    "format": "SÉRIE",
+    "synopsis": "A cada três meses, uma avaliação; a cada nível, um personagem que muda junto com a criança. Do bebê ao atleta, a evolução na água ganha forma e cor.",
+    "behind": "Episódio da série \"Superpoderes da natação\", sobre evolução. Os mascotes se transformam a cada etapa vencida, o que torna visível para pais e alunos um processo pedagógico que antes ficava só no papel: certificado, passaporte de conquistas e equipe.",
+    "credits": "Roteiro e direção: Fabio Miraglia · Produção: Sniffer Studio"
+   },
+   "en": {
+    "title": "Milestones",
+    "format": "SERIES",
+    "synopsis": "An assessment every three months; at every level, a character that grows with the child. From baby to athlete, progress in the water takes shape and colour.",
+    "behind": "An episode of the \"Superpowers of swimming\" series, about growth. The mascots transform at every stage reached, making visible to parents and students a teaching process that used to live only on paper: certificate, achievement passport and team.",
+    "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
+   }
+  },
+  {
+   "slug": "ai-que-medo",
+   "client": "MGB",
+   "vimeo": "",
+   "duration": "1min14s",
+   "pt": {
+    "title": "Ai que Medo!",
+    "format": "SÉRIE",
+    "synopsis": "Para um menino na beira da piscina, a água vira um monstro. Com dois acessórios de natação ao lado e a turma chamando, ele descobre que é muito melhor pular junto.",
+    "behind": "Episódio sobre confiança. O medo é mostrado do jeito que a criança o sente: a piscina escura vira uma criatura de água, e a luz só volta quando o menino aceita ajuda. A virada de iluminação conta a história sem precisar de narração.",
+    "credits": "Roteiro e direção: Fabio Miraglia · Produção: Sniffer Studio"
+   },
+   "en": {
+    "title": "So Scary!",
+    "format": "SERIES",
+    "synopsis": "To a boy at the edge of the pool, the water becomes a monster. With two swim accessories at his side and his class calling, he finds out it's much better to jump in together.",
+    "behind": "An episode about confidence. Fear is shown the way a child feels it: the dark pool turns into a water creature, and the light only returns when the boy accepts help. The shift in lighting tells the story without narration.",
+    "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
+   }
+  },
+  {
+   "slug": "que-sufoco",
+   "client": "MGB",
+   "vimeo": "",
+   "duration": "1min23s",
+   "pt": {
+    "title": "Que Sufoco!",
+    "format": "SÉRIE",
+    "synopsis": "Uma menina corre atrás da bola e cai na piscina. O susto dura um segundo, porque ela sabe nadar, e o filme termina com um recado direto aos pais.",
+    "behind": "Episódio sobre segurança, sem uma palavra falada. O tema é sério, afogamento infantil, e foi tratado com leveza: humor e cor carregam o filme até a cartela final, que lembra que a falta de supervisão de um adulto é a principal causa de afogamento infantil.",
+    "credits": "Roteiro e direção: Fabio Miraglia · Produção: Sniffer Studio"
+   },
+   "en": {
+    "title": "Phew!",
+    "format": "SERIES",
+    "synopsis": "A little girl chases her ball and falls into the pool. The scare lasts a second, because she knows how to swim, and the film ends with a direct message to parents.",
+    "behind": "An episode about safety, without a single spoken word. The subject is serious, child drowning, and it was handled lightly: humour and colour carry the film to the final card, which reminds parents that lack of adult supervision is the leading cause of child drowning.",
+    "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
+   }
+  },
+  {
+   "slug": "diversao",
+   "client": "MGB",
+   "vimeo": "",
+   "duration": "",
+   "pt": {
+    "title": "[Diversão: título a confirmar]",
+    "format": "SÉRIE",
+    "synopsis": "[Sinopse a redigir: o arquivo tem 588 MB e passou do limite de envio.]",
+    "behind": "[A redigir.]",
+    "credits": "Roteiro e direção: Fabio Miraglia · Produção: Sniffer Studio"
+   },
+   "en": {
+    "title": "[Fun: title to confirm]",
+    "format": "SERIES",
+    "synopsis": "[Synopsis to come.]",
+    "behind": "[To come.]",
+    "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
+   }
+  }
+ ],
+ "people": [
+  {
+   "name": "Fabio Miraglia",
+   "email": "fabio@studiosniffer.com",
+   "portrait": "",
+   "pt": {
+    "role": "Sócio e diretor criativo",
+    "bio": "Construiu sua trajetória como publicitário em grandes agências, criando para marcas de primeira linha. Levou esse repertório de conceito e construção de marca para o cinema de animação: no Sniffer, assina roteiro e direção de cada filme."
+   },
+   "en": {
+    "role": "Partner and creative director",
+    "bio": "Built his career in advertising at major agencies, creating for leading brands. He brought that grounding in concept and brand building to animated cinema: at Sniffer, he writes and directs every film."
+   }
+  },
+  {
+   "name": "Geraldine Miraglia",
+   "email": "geraldine@studiosniffer.com",
+   "portrait": "",
+   "pt": {
+    "role": "Sócia · [cargo a confirmar]",
+    "bio": "[Bio a confirmar, focada em repertório e trabalhos.]"
+   },
+   "en": {
+    "role": "Partner · [title to confirm]",
+    "bio": "[Bio to confirm, focused on experience and work.]"
+   }
+  }
+ ]
+}
