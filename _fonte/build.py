@@ -80,7 +80,7 @@ HOME = """{% extends "base" %}{% block main %}
   <h2>{{ t.films_title }}</h2>
   <p class="lead narrow">{{ t.films_text }}</p>
   <ol class="grid">
-  {% for f in films %}
+  {% for f in films if f.group == 'mgb' %}
     <li class="card">
       <a href="{{ r }}{{ film_base }}{{ f.slug }}/{{ ix }}">
         <div class="cover">
@@ -94,6 +94,21 @@ HOME = """{% extends "base" %}{% block main %}
     </li>
   {% endfor %}
   </ol>
+</section>
+
+<section id="autorais" class="wrap block">
+  <p class="kicker">{{ t.own_kicker }}</p>
+  <h2>{{ t.own_title }}</h2>
+  <p class="lead narrow">{{ t.own_text }}</p>
+  <p class="own-links">{% for l in own_links %}<a href="{{ l.url }}" rel="noopener">{{ l.label if lang=='pt' else l.label_en }} ↗</a>{% endfor %}</p>
+  {% set own = films|selectattr('group','equalto','autoral')|list %}
+  {% if own %}<ol class="grid">{% for f in own %}
+    <li class="card"><a href="{{ r }}{{ film_base }}{{ f.slug }}/{{ ix }}">
+      <div class="cover">{% if f.loop %}<video src="{{ r }}assets/films/{{ f.loop }}" muted loop playsinline autoplay preload="metadata"></video>{% else %}<div class="ph"><span>RD</span></div>{% endif %}</div>
+      <p class="credit">{{ f.client }} | {{ f[lang].title|upper }}</p>
+      <p class="tag">{{ f[lang].format }}{% if f.duration %} · {{ f.duration }}{% endif %}</p>
+      <p class="syn">{{ f[lang].synopsis }}</p></a></li>
+  {% endfor %}</ol>{% else %}<p class="soon">{{ t.own_soon }}</p>{% endif %}
 </section>
 
 <section id="quem" class="wrap block">
@@ -167,7 +182,7 @@ for f in data["films"]:
     f["loop"] = media(f"{f['slug']}-loop.mp4")
     f["story"] = media(f"{f['slug']}-story.jpg")
     f["final"] = media(f"{f['slug']}-final.jpg")
-    f["file"] = media(f"{f['slug']}.mp4")
+    f["file"] = "" if os.environ.get("NOFILMS") == "1" else media(f"{f['slug']}.mp4")
     f["poster"] = media(f"{f['slug']}-poster.jpg")
 logo_file = next((n for n in ("logo.png",) if (SRC/"assets"/n).exists()), "")
 reel_file = "reel.mp4" if (SRC / "assets" / "reel.mp4").exists() else ""
@@ -191,7 +206,7 @@ for lang in ("pt", "en"):
     t = data[lang]
     prefix = "" if lang == "pt" else "en/"
     other_prefix = "en/" if lang == "pt" else ""
-    common = dict(t=t, lang=lang, site=data["site"], films=data["films"], people=data["people"],
+    common = dict(t=t, lang=lang, site=data["site"], films=data["films"], people=data["people"], own_links=data.get("own_links", []),
                   reel_file=reel_file, logo_file=logo_file, hero_loop=hero_loop, ix=IX, preview=PREVIEW, staging=STAGING, film_base=prefix + "filmes/")
     # home: r = caminho relativo até a raiz
     r = "" if lang == "pt" else "../"
@@ -205,7 +220,7 @@ for lang in ("pt", "en"):
         r = "../" * depth
         p = f"filmes/{f['slug']}/"
         write(prefix + p + "index.html", env.get_template("film").render(
-            **common, r=r, f=f, nxt=data["films"][(i + 1) % n], home=prefix,
+            **common, r=r, f=f, nxt=[x for x in data["films"] if x["group"]==f["group"]][([x["slug"] for x in data["films"] if x["group"]==f["group"]].index(f["slug"])+1) % len([x for x in data["films"] if x["group"]==f["group"]])], home=prefix,
             other_path=other_prefix + p,
             page_title=f"{f['client']} | {f[lang]['title']} · Sniffer Studio",
             page_desc=f[lang]["synopsis"],

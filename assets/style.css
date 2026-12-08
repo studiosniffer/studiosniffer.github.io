@@ -110,3 +110,7 @@ figcaption{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var
   .grid,.pair{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cover video{transition:none}}
+
+.own-links{display:flex;gap:28px;flex-wrap:wrap;margin-top:20px;font-size:14px;letter-spacing:.06em}
+.own-links a{border-bottom:1px solid var(--line);padding-bottom:2px}.own-links a:hover{border-color:var(--accent);color:var(--accent)}
+.soon{margin-top:40px;color:var(--mute);font-size:15px}

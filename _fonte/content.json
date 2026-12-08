@@ -41,7 +41,11 @@
   "contact_text": "Sem formulário: escreva para um de nós.",
   "contact_general": "Contato geral",
   "footer": "Sniffer Studio · Curitiba, Brasil",
-  "slogan": "Sempre no rastro de grandes histórias para contar."
+  "slogan": "Sempre no rastro de grandes histórias para contar.",
+  "own_kicker": "Projetos autorais",
+  "own_title": "Red Dog",
+  "own_text": "A Red Dog é a casa autoral do estúdio: uma editora de livros ilustrados e uma marca de camisetas com estampas próprias. É onde criamos personagens e universos do zero, e de onde saem muitos dos nossos filmes.",
+  "own_soon": "Os primeiros filmes desta seção estão em montagem."
  },
  "en": {
   "lang": "en",
@@ -80,7 +84,11 @@
   "contact_text": "No forms: write to one of us.",
   "contact_general": "General enquiries",
   "footer": "Sniffer Studio · Curitiba, Brazil",
-  "slogan": "Always on the trail of great stories to tell."
+  "slogan": "Always on the trail of great stories to tell.",
+  "own_kicker": "Original projects",
+  "own_title": "Red Dog",
+  "own_text": "Red Dog is the studio's own house: a publisher of illustrated books and a T-shirt label with original prints. It's where we create characters and worlds from scratch, and where many of our films come from.",
+  "own_soon": "The first films in this section are in the edit."
  },
  "films": [
   {
@@ -101,7 +109,8 @@
     "synopsis": "Water tells its own story: it saw life begin, giants fall and humankind arrive. In the end, it reveals that everything it witnessed also lives in every swimmer.",
     "behind": "The narrator is water itself, and it never appears as a pool until the last minute: the whole film is built from drops and particles in black and white, and only at the close does a real swimmer enter the frame. A brand manifesto made as cinema, not as a campaign piece.",
     "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
-   }
+   },
+   "group": "mgb"
   },
   {
    "slug": "herois-aquaticos",
@@ -121,7 +130,8 @@
     "synopsis": "From a small town in Brazil to the world, a swimmer crosses oceans and meets the crew of the Aquatic Heroes. Together they set out to prove that the extraordinary lives in each of us.",
     "behind": "The film introduces the method's eight mascots one by one, each carrying its own value: affection, curiosity, kindness, courage, creativity, respect, leadership and perseverance. The founder's journey becomes the origin myth of the whole character universe.",
     "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
-   }
+   },
+   "group": "mgb"
   },
   {
    "slug": "conquistas",
@@ -141,7 +151,8 @@
     "synopsis": "An assessment every three months; at every level, a character that grows with the child. From baby to athlete, progress in the water takes shape and colour.",
     "behind": "An episode of the \"Superpowers of swimming\" series, about growth. The mascots transform at every stage reached, making visible to parents and students a teaching process that used to live only on paper: certificate, achievement passport and team.",
     "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
-   }
+   },
+   "group": "mgb"
   },
   {
    "slug": "ai-que-medo",
@@ -161,7 +172,8 @@
     "synopsis": "To a boy at the edge of the pool, the water becomes a monster. With two swim accessories at his side and his class calling, he finds out it's much better to jump in together.",
     "behind": "An episode about confidence. Fear is shown the way a child feels it: the dark pool turns into a water creature, and the light only returns when the boy accepts help. The shift in lighting tells the story without narration.",
     "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
-   }
+   },
+   "group": "mgb"
   },
   {
    "slug": "que-sufoco",
@@ -181,7 +193,8 @@
     "synopsis": "A little girl chases her ball and falls into the pool. The scare lasts a second, because she knows how to swim, and the film ends with a direct message to parents.",
     "behind": "An episode about safety, without a single spoken word. The subject is serious, child drowning, and it was handled lightly: humour and colour carry the film to the final card, which reminds parents that lack of adult supervision is the leading cause of child drowning.",
     "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
-   }
+   },
+   "group": "mgb"
   },
   {
    "slug": "isto-sim-e-diversao",
@@ -200,6 +213,28 @@
     "format": "SERIES",
     "synopsis": "Two friends walk into the locker room glued to their phones, each in his own corner. One visit from Polwerine and one swim class later, they leave laughing, teasing each other and racing off to eat together.",
     "behind": "An episode about friendship. The first half is nearly silent, with a locked-off camera, like the quiet of two screens; the conversation only starts after the water. The closing dialogue, all kids' slang, was written to sound like recess, not like a lesson.",
+    "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
+   },
+   "group": "mgb"
+  },
+  {
+   "slug": "beautiful-joe",
+   "client": "RED DOG",
+   "group": "autoral",
+   "vimeo": "",
+   "duration": "",
+   "pt": {
+    "title": "[Beautiful Joe: em montagem]",
+    "format": "CURTA",
+    "synopsis": "[A redigir quando o filme estiver pronto.]",
+    "behind": "[A redigir.]",
+    "credits": "Roteiro e direção: Fabio Miraglia · Produção: Sniffer Studio"
+   },
+   "en": {
+    "title": "[Beautiful Joe: in the edit]",
+    "format": "SHORT",
+    "synopsis": "[To come.]",
+    "behind": "[To come.]",
     "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
    }
   }
@@ -224,12 +259,24 @@
    "portrait": "geraldine.mp4",
    "pt": {
     "role": "Sócia e produtora executiva",
-    "bio": "Chegou à animação depois de dois ofícios de escuta e precisão: a fonoaudiologia e a alta cozinha. No estúdio, conduz a produção e a gestão de cada projeto e cria e anima ao lado do Fabio, sob a direção dele."
+    "bio": "Chegou à animação depois de dois ofícios de escuta e precisão: a fonoaudiologia e a alta cozinha. No estúdio, conduz a produção e a gestão de cada projeto e cria e anima ao lado do Fabio."
    },
    "en": {
     "role": "Partner and executive producer",
-    "bio": "She came to animation after two crafts built on listening and precision: speech therapy and professional cooking. At the studio she runs the production and management of every project, and creates and animates alongside Fabio, under his direction."
+    "bio": "She came to animation after two crafts built on listening and precision: speech therapy and professional cooking. At the studio she runs the production and management of every project, and creates and animates alongside Fabio."
    }
+  }
+ ],
+ "own_links": [
+  {
+   "label": "Loja Red Dog",
+   "label_en": "Red Dog shop",
+   "url": "https://usereddog.com.br"
+  },
+  {
+   "label": "Instagram @use.reddog",
+   "label_en": "Instagram @use.reddog",
+   "url": "https://instagram.com/use.reddog"
   }
  ]
 }
