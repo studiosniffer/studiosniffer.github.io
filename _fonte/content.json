@@ -208,7 +208,7 @@
   {
    "name": "Fabio Miraglia",
    "email": "fabio@studiosniffer.com",
-   "portrait": "",
+   "portrait": "fabio.mp4",
    "pt": {
     "role": "Sócio e diretor criativo",
     "bio": "Construiu sua trajetória como publicitário em grandes agências, criando para marcas de primeira linha. Levou esse repertório de conceito e construção de marca para o cinema de animação: no Sniffer, assina roteiro e direção de cada filme."
@@ -221,14 +221,14 @@
   {
    "name": "Geraldine Miraglia",
    "email": "geraldine@studiosniffer.com",
-   "portrait": "",
+   "portrait": "geraldine.mp4",
    "pt": {
-    "role": "Sócia · [cargo a confirmar]",
-    "bio": "[Bio a confirmar, focada em repertório e trabalhos.]"
+    "role": "Sócia e produtora executiva",
+    "bio": "Chegou à animação depois de dois ofícios de escuta e precisão: a fonoaudiologia e a alta cozinha. No estúdio, conduz a produção e a gestão de cada projeto e cria e anima ao lado do Fabio, sob a direção dele."
    },
    "en": {
-    "role": "Partner · [title to confirm]",
-    "bio": "[Bio to confirm, focused on experience and work.]"
+    "role": "Partner and executive producer",
+    "bio": "She came to animation after two crafts built on listening and precision: speech therapy and professional cooking. At the studio she runs the production and management of every project, and creates and animates alongside Fabio, under his direction."
    }
   }
  ]
