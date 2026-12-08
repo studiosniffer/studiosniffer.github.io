@@ -184,22 +184,22 @@
    }
   },
   {
-   "slug": "diversao",
+   "slug": "isto-sim-e-diversao",
    "client": "MGB",
    "vimeo": "",
-   "duration": "",
+   "duration": "1min21s",
    "pt": {
-    "title": "[Diversão: título a confirmar]",
+    "title": "Isto Sim é Diversão",
     "format": "SÉRIE",
-    "synopsis": "[Sinopse a redigir: o arquivo tem 588 MB e passou do limite de envio.]",
-    "behind": "[A redigir.]",
+    "synopsis": "Dois amigos chegam ao vestiário presos ao celular, cada um no seu canto. Uma aparição do Polwerine e uma aula na piscina depois, saem rindo, provocando um ao outro e correndo para comer juntos.",
+    "behind": "Episódio sobre sociabilidade. A primeira metade é quase muda e de câmera parada, como o silêncio de duas telas; a conversa só começa depois da água. O diálogo final, todo em gíria de criança, foi escrito para soar como recreio, não como lição.",
     "credits": "Roteiro e direção: Fabio Miraglia · Produção: Sniffer Studio"
    },
    "en": {
-    "title": "[Fun: title to confirm]",
+    "title": "Now That's Fun",
     "format": "SERIES",
-    "synopsis": "[Synopsis to come.]",
-    "behind": "[To come.]",
+    "synopsis": "Two friends walk into the locker room glued to their phones, each in his own corner. One visit from Polwerine and one swim class later, they leave laughing, teasing each other and racing off to eat together.",
+    "behind": "An episode about friendship. The first half is nearly silent, with a locked-off camera, like the quiet of two screens; the conversation only starts after the water. The closing dialogue, all kids' slang, was written to sound like recess, not like a lesson.",
     "credits": "Written and directed by Fabio Miraglia · Produced by Sniffer Studio"
    }
   }
