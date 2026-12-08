@@ -93,7 +93,8 @@ figcaption{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var
 .next:hover{color:var(--accent)}
 
 .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:40px 32px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
-.foot-logo{flex:0 0 100%;margin-bottom:20px}.logo-foot{width:min(420px,80vw);height:auto}
+.foot-logo{flex:0 0 100%;margin-bottom:20px;display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap}.logo-foot{width:min(320px,62vw);height:auto}
+.slogan{font:400 22px/1.25 "Adobe Garamond Pro","EB Garamond",Garamond,var(--serif);color:var(--ink);max-width:7.5em;margin:0 0 6px}
 .foot a:hover{color:var(--ink)}
 
 @media (max-width:900px){

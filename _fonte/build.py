@@ -47,7 +47,7 @@ BASE = """<!DOCTYPE html>
 </header>
 {% block main %}{% endblock %}
 <footer class="foot">
-  {% if logo_file %}<div class="foot-logo"><img class="logo-foot" src="{{ r }}assets/{{ logo_file }}" alt="Sniffer Studio · {{ t.slogan }}"></div>{% endif %}
+  {% if logo_file %}<div class="foot-logo"><img class="logo-foot" src="{{ r }}assets/logo-mark-lg.png" alt="Sniffer Studio"><p class="slogan">{{ t.slogan }}</p></div>{% endif %}
   <span>{{ t.footer }}</span>
   <a href="mailto:{{ site.contato }}">{{ site.contato }}</a>
 </footer>
