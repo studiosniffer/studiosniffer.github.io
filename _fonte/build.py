@@ -226,5 +226,5 @@ for lang in ("pt", "en"):
             page_desc=f[lang]["synopsis"],
             url_self="/" + prefix + p, url_pt="/" + p, url_en="/en/" + p))
 
-if not (PREVIEW or STAGING): (DIST / "CNAME").write_text("studiosniffer.com\n")
+# (sem CNAME: hospedagem na Netlify desde 09/12/2026)
 print("ok:", sorted(str(p.relative_to(DIST)) for p in DIST.rglob("*.html")))
