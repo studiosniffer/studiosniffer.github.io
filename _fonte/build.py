@@ -104,7 +104,7 @@ HOME = """{% extends "base" %}{% block main %}
   {% set own = films|selectattr('group','equalto','autoral')|list %}
   {% if own %}<ol class="grid">{% for f in own %}
     <li class="card"><a href="{{ r }}{{ film_base }}{{ f.slug }}/{{ ix }}">
-      <div class="cover">{% if f.loop %}<video src="{{ r }}assets/films/{{ f.loop }}" muted loop playsinline autoplay preload="metadata"></video>{% else %}<div class="ph"><span>RD</span></div>{% endif %}</div>
+      <div class="cover{% if f.vertical %} vertical{% endif %}">{% if f.loop %}<video src="{{ r }}assets/films/{{ f.loop }}" muted loop playsinline autoplay preload="metadata"></video>{% else %}<div class="ph"><span>RD</span></div>{% endif %}</div>
       <p class="credit">{{ f.client }} | {{ f[lang].title|upper }}</p>
       <p class="tag">{{ f[lang].format }}{% if f.duration %} · {{ f.duration }}{% endif %}</p>
       <p class="syn">{{ f[lang].synopsis }}</p></a></li>
@@ -148,7 +148,7 @@ FILM = """{% extends "base" %}{% block main %}
   <a class="back" href="{{ r }}{{ home }}{{ ix }}#filmes">← {{ t.film_back }}</a>
   <p class="credit big">{{ f.client }} | {{ f[lang].title|upper }}</p>
   <p class="tag">{{ f[lang].format }}{% if f.duration %} · {{ f.duration }}{% endif %}</p>
-  <div class="player">
+  <div class="player{% if f.vertical %} vertical{% endif %}">
     {% if f.vimeo %}<iframe src="https://player.vimeo.com/video/{{ f.vimeo }}?title=0&byline=0&portrait=0&dnt=1" title="{{ f.client }} | {{ f[lang].title }}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
     {% elif f.file %}<video src="{{ r }}assets/films/{{ f.file }}" poster="{{ r }}assets/films/{{ f.poster }}" controls playsinline preload="metadata"></video>
     {% else %}<div class="ph"><span>{{ t.pending_video }}</span></div>{% endif %}
