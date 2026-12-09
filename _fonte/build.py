@@ -104,7 +104,7 @@ HOME = """{% extends "base" %}{% block main %}
   {% set own = films|selectattr('group','equalto','autoral')|list %}
   {% if own %}<ol class="grid">{% for f in own %}
     <li class="card"><a href="{{ r }}{{ film_base }}{{ f.slug }}/{{ ix }}">
-      <div class="cover{% if f.vertical %} vertical{% endif %}">{% if f.loop %}<video src="{{ r }}assets/films/{{ f.loop }}" muted loop playsinline autoplay preload="metadata"></video>{% else %}<div class="ph"><span>RD</span></div>{% endif %}</div>
+      <div class="cover">{% if f.loop %}<video src="{{ r }}assets/films/{{ f.loop }}" muted loop playsinline autoplay preload="metadata"></video>{% else %}<div class="ph"><span>RD</span></div>{% endif %}</div>
       <p class="credit">{{ f.client }} | {{ f[lang].title|upper }}</p>
       <p class="tag">{{ f[lang].format }}{% if f.duration %} · {{ f.duration }}{% endif %}</p>
       <p class="syn">{{ f[lang].synopsis }}</p></a></li>
